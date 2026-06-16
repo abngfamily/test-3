@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- This tells the browser what kind of file this is -->
+  <meta charset="UTF-8">
+  <!-- This makes it look good on phones too -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- The title shows up on the browser tab -->
+  <title>Hello World</title>
+  <style>
+    /* Center everything on the page */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f0f8ff; /* light blue background */
+      font-family: Arial, sans-serif;
+    }
+
+    /* The main card in the middle */
+    .card {
+      text-align: center;
+      background: white;
+      padding: 60px 80px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Big friendly heading */
+    h1 {
+      font-size: 3rem;
+      color: #4a90d9;
+      margin-bottom: 10px;
+    }
+
+    /* Smaller subtitle text */
+    p {
+      font-size: 1.2rem;
+      color: #666;
+    }
+
+    /* A little wave emoji animation */
+    .wave {
+      display: inline-block;
+      animation: wave 1.5s infinite;
+    }
+
+    @keyframes wave {
+      0%   { transform: rotate(0deg); }
+      25%  { transform: rotate(20deg); }
+      50%  { transform: rotate(0deg); }
+      75%  { transform: rotate(-10deg); }
+      100% { transform: rotate(0deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- The main greeting -->
+    <h1><span class="wave">👋</span> Hello, World!</h1>
+    <p>Welcome to my very first website. 🌍</p>
+  </div>
+
+</body>
+</html>
